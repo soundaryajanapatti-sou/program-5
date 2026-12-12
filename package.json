@@ -1,17 +1,13 @@
 
-const express = require('express');
-const app = express();
-
-app.get('/', (req, res) => {
-  res.send('{ "response": "Hello From DSCE" }');
-});
-
-app.get('/will', (req, res) => {
-  res.send('{ "response": "Hello World" }');
-});
-
-app.get('/ready', (req, res) => {
-  res.send('{ "response": "Great!, It works!" }');
-});
-
-module.exports = app;
+{
+  "name": "program-5",
+  "version": "1.0.0",
+  "description": "Node.js Docker application",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

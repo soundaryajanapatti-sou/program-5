@@ -1,0 +1,12 @@
+
+{
+  "name": "program-5",
+  "version": "1.0.0",
+  "main": "index.json",
+  "scripts": {
+    "start": "node index.json"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
